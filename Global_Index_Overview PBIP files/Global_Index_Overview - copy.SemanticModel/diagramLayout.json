@@ -1,0 +1,99 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 276,
+            "y": 5.5
+          },
+          "nodeIndex": "Calendar",
+          "nodeLineageTag": "4c9a2a47-f973-4ddf-abd9-c59c1ed3b4b0",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 578,
+            "y": 0
+          },
+          "nodeIndex": "Fact_MarketData",
+          "nodeLineageTag": "564c1dc5-937c-4e07-af77-f189392319c2",
+          "size": {
+            "height": 439,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 867,
+            "y": 1.5
+          },
+          "nodeIndex": "Dim_Index",
+          "nodeLineageTag": "2a76c1b1-9f33-420e-9476-34238f2fef69",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 275.19998931884766,
+            "y": 299
+          },
+          "nodeIndex": "MeasuresTable",
+          "size": {
+            "height": 145,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 876.80001068115234,
+            "y": 245
+          },
+          "nodeIndex": "Risk-Adjusted Metric",
+          "nodeLineageTag": "5ecb5af2-03ec-4d82-bcd2-f0729b0868d9",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 866.60002136230469,
+            "y": 464
+          },
+          "nodeIndex": "Market Breadth Category",
+          "nodeLineageTag": "70a0d1be-be63-496b-a640-09ace2d1ee50",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Global_Index_Overview - Copy"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "31009d8c-5dea-4702-8e43-b790ee9c9d56"
+  }
+}

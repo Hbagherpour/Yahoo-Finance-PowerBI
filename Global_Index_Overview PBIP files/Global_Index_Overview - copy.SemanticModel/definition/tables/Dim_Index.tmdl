@@ -1,0 +1,134 @@
+table Dim_Index
+	lineageTag: 2a76c1b1-9f33-420e-9476-34238f2fef69
+
+	column Index
+		dataType: string
+		lineageTag: 4b9f96fc-b8e1-4bf6-adc2-cc2861e86260
+		summarizeBy: none
+		sourceColumn: Index
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: 46fcfeac-24a5-48f1-bbaf-2331f0222955
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: aedda6bd-fdb2-4443-8006-e544bb3cbe58
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Currency
+		dataType: string
+		lineageTag: 7ebdf8c9-c8e6-4972-9f8d-853db4b4e298
+		summarizeBy: none
+		sourceColumn: Currency
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Market Type'
+		dataType: string
+		lineageTag: 7eb886e7-913b-4dc8-a8bb-c3e28d956482
+		summarizeBy: none
+		sourceColumn: Market Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Exchange
+		dataType: string
+		lineageTag: 63cf59b7-e59f-4839-ae0c-5ae92bcaca66
+		summarizeBy: none
+		sourceColumn: Exchange
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Index = m
+		mode: import
+		source =
+				let
+				    Source = Fact_MarketData,
+				    #"Removed Columns" = Table.RemoveColumns(Source,{"Date", "Open", "High", "Low", "Close", "Volume"}),
+				    #"Removed Duplicates" = Table.Distinct(#"Removed Columns"),
+				    #"Added Custom" = Table.AddColumn(#"Removed Duplicates", "Country", each if [Index] = "S&P 500" then "United States"
+				else if [Index] = "Nasdaq 100" then "United States"
+				else if [Index] = "FTSE 100" then "United Kingdom"
+				else if [Index] = "DAX" then "Germany"
+				else if [Index] = "CAC 40" then "France"
+				else if [Index] = "Nikkei 225" then "Japan"
+				else if [Index] = "Hang Seng" then "Hong Kong"
+				else if [Index] = "STOXX 50" then "Belgium"
+				else if [Index] = "CSI 300" then "China"
+				else if [Index] = "NSE NIFTY 50" then "India"
+				else if [Index] = "Índice Bovespa" then "Brazil"
+				else if [Index] = "Tadawul All Shares Index" then "Saudi Arabia"
+				else if [Index] = "S&P/ASX 20" then "Australia"
+				else null),
+				    #"Added Custom1" = Table.AddColumn(#"Added Custom", "Region", each if [Country] = "United States" then "North America"
+				else if [Country] = "United Kingdom" then "Europe"
+				else if [Country] = "Germany" then "Europe"
+				else if [Country] = "France" then "Europe"
+				else if [Country] = "Belgium" then "Europe"
+				else if [Country] = "Japan" then "Asia-Pacific"
+				else if [Country] = "Hong Kong" then "Asia-Pacific"
+				else if [Country] = "China" then "Asia-Pacific"
+				else if [Country] = "India" then "Asia-Pacific"
+				else if [Country] = "Australia" then "Asia-Pacific"
+				else if [Country] = "Brazil" then "South America"
+				else if [Country] = "Saudi Arabia" then "Middle East"
+				else null),
+				    #"Added Custom2" = Table.AddColumn(#"Added Custom1", "Currency", each if [Index] = "S&P 500" then "USD"
+				else if [Index] = "Nasdaq 100" then "USD"
+				else if [Index] = "FTSE 100" then "GBP"
+				else if [Index] = "DAX" then "EUR"
+				else if [Index] = "CAC 40" then "EUR"
+				else if [Index] = "Nikkei 225" then "JPY"
+				else if [Index] = "Hang Seng" then "HKD"
+				else if [Index] = "STOXX 50" then "EUR"
+				else if [Index] = "CSI 300" then "CNY"
+				else if [Index] = "NSE NIFTY 50" then "INR"
+				else if [Index] = "Índice Bovespa" then "BRL"
+				else if [Index] = "Tadawul All Shares Index" then "SAR"
+				else if [Index] = "S&P/ASX 20" then "AUD"
+				else null),
+				    #"Added Custom3" = Table.AddColumn(#"Added Custom2", "Market Type", each if [Index] = "S&P 500" then "Developed"
+				    else if [Index] = "Nasdaq 100" then "Developed"
+				    else if [Index] = "FTSE 100" then "Developed"
+				    else if [Index] = "DAX" then "Developed"
+				    else if [Index] = "CAC 40" then "Developed"
+				    else if [Index] = "Nikkei 225" then "Developed"
+				    else if [Index] = "Hang Seng" then "Developed"
+				    else if [Index] = "STOXX 50" then "Developed"
+				    else if [Index] = "CSI 300" then "Emerging"
+				    else if [Index] = "NSE NIFTY 50" then "Emerging"
+				    else if [Index] = "Índice Bovespa" then "Emerging"
+				    else if [Index] = "Tadawul All Shares Index" then "Emerging"
+				    else if [Index] = "S&P/ASX 20" then "Developed"
+				    else null),
+				    #"Added Custom4" = Table.AddColumn(#"Added Custom3", "Exchange", each if [Index] = "S&P 500" then "NYSE"
+				    else if [Index] = "Nasdaq 100" then "Nasdaq"
+				    else if [Index] = "FTSE 100" then "London Stock Exchange"
+				    else if [Index] = "DAX" then "Xetra"
+				    else if [Index] = "CAC 40" then "Euronext Paris"
+				    else if [Index] = "Nikkei 225" then "Tokyo Stock Exchange"
+				    else if [Index] = "Hang Seng" then "HKEX"
+				    else if [Index] = "STOXX 50" then "STOXX Ltd"
+				    else if [Index] = "CSI 300" then "Shanghai/Shenzhen"
+				    else if [Index] = "NSE NIFTY 50" then "NSE India"
+				    else if [Index] = "Índice Bovespa" then "B3"
+				    else if [Index] = "Tadawul All Shares Index" then "Tadawul"
+				    else if [Index] = "S&P/ASX 20" then "ASX"
+				    else null)
+				in
+				    #"Added Custom4"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

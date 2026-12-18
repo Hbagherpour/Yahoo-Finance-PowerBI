@@ -6,3 +6,5 @@
 *.pbix
 #ignore some jpg files
 *.jpg
+#ignore some log files
+*.log

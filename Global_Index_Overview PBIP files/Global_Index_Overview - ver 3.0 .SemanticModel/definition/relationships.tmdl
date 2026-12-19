@@ -1,8 +1,0 @@
-relationship AutoDetected_a3452830-ce34-4f48-8a5e-61241a4c945e
-	fromColumn: Fact_MarketData.Index
-	toColumn: Dim_Index.Index
-
-relationship d8ff3c86-195b-2293-d3e5-5d76d1a95857
-	fromColumn: Fact_MarketData.Date
-	toColumn: Calendar.Date
-

@@ -1,0 +1,151 @@
+table Calendar
+	lineageTag: 4c9a2a47-f973-4ddf-abd9-c59c1ed3b4b0
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: General Date
+		lineageTag: 4fccf510-4cb1-486a-a5da-a4da460de48f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year = YEAR(Calendar[Date])
+		formatString: 0
+		lineageTag: 487ac788-ed99-4469-8e49-2da6987329c2
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month = FORMAT(Calendar[Date],"MMMM")
+		lineageTag: 46b974cd-1331-41ba-b7cf-891f675edf9d
+		summarizeBy: none
+		sortByColumn: 'Month Number'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Number' = MONTH(Calendar[Date])
+		isHidden
+		formatString: 0
+		lineageTag: 813279fe-a80f-4a8f-bb6d-c4e96af2004f
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter = "Q"&FORMAT(Calendar[Date],"Q")
+		lineageTag: 4a50265a-2ce1-4a29-a14b-990fd27d900e
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Week = WEEKNUM(Calendar[Date])
+		formatString: 0
+		lineageTag: 606e369e-9232-41fa-b738-ebb239854f35
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day Number' =
+			
+			WEEKDAY('Calendar'[Date], 2)
+		formatString: 0
+		lineageTag: 74f6efc5-d3a2-4709-9631-146292a8032c
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day of Week' = FORMAT('Calendar'[Date], "dddd")
+		lineageTag: 3c83c05e-93e9-43c0-87cd-98ed40bcba1b
+		summarizeBy: none
+		sortByColumn: 'Day Number'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month-Year = FORMAT('Calendar'[Date], "MMM yyyy")
+		lineageTag: bfacf70a-c402-4df2-b62a-748a5f464af4
+		summarizeBy: none
+		sortByColumn: YearMonthSort
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearMonthSort = YEAR('Calendar'[Date]) * 100 + MONTH('Calendar'[Date])
+		isHidden
+		formatString: 0
+		lineageTag: e7e93a99-bb60-4b13-98d7-f33ca0a45df2
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Is Weekend' =
+			
+			IF(
+			    WEEKDAY('Calendar'[Date], 2) > 5,
+			    "Yes",
+			    "No"
+			)
+		lineageTag: 23e2d4f1-adba-4087-9020-207c1f0dc453
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Year Quarter' =
+			
+			FORMAT('Calendar'[Date], "yyyy")
+			    & " Q"
+			    & FORMAT('Calendar'[Date], "Q")
+		lineageTag: 1d8d6e21-b4e4-467d-a12c-eb4d2ded1c2e
+		summarizeBy: none
+		sortByColumn: YearQuarterSort
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearQuarterSort =
+			
+			YEAR('Calendar'[Date]) * 10
+			    + QUARTER('Calendar'[Date])
+		isHidden
+		formatString: 0
+		lineageTag: 371eb3a7-9d94-4309-aa2f-3142c5c6d8c1
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Start' =
+			
+			DATE(
+			    YEAR('Calendar'[Date]),
+			    MONTH('Calendar'[Date]),
+			    1
+			)
+		formatString: Long Date
+		lineageTag: 90247295-1a40-447e-b754-e308af00d0c0
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Month End' =
+			
+			EOMONTH('Calendar'[Date], 0)
+		formatString: Long Date
+		lineageTag: f7334aff-6eca-4f3d-aa89-ec3d1e46237f
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Calendar = calculated
+		mode: import
+		source =
+				
+				CALENDAR(
+				MIN(Fact_MarketData[Date]),
+				MAX(Fact_MarketData[Date])
+				)
+
+	annotation PBI_Id = ae3cab887ba74b9b9df28127c00ff975
+

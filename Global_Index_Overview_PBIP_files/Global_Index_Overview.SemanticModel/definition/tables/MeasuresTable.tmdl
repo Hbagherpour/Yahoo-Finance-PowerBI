@@ -4244,6 +4244,7 @@ table MeasuresTable
 		displayFolder: Performance\Returns
 		lineageTag: 44bf14e2-fde8-435e-a656-e6d89f2b959f
 
+	/// Provides a constant tile size of 1 for heatmap visualizations.
 	measure 'Heatmap Tile Size' = 1
 		formatString: 0
 		displayFolder: Performance\Visual Helpers
@@ -4297,6 +4298,7 @@ table MeasuresTable
 		displayFolder: Performance\Returns
 		lineageTag: 52380ade-3343-481c-b70a-5384c49a0085
 
+	/// Displays the current drawdown as a formatted percentage for one selected index.
 	measure 'Current Drawdown Card' =
 			
 			IF(
@@ -4313,6 +4315,7 @@ table MeasuresTable
 		displayFolder: Risk\Drawdown
 		lineageTag: 4038900f-4e9b-4764-90a6-7c3e990f2533
 
+	/// Displays the maximum drawdown as a formatted percentage for one selected index.
 	measure 'Maximum Drawdown Card' =
 			
 			IF(
@@ -4329,6 +4332,7 @@ table MeasuresTable
 		displayFolder: Risk\Drawdown
 		lineageTag: 2787c840-4d8c-483c-bb65-f46f45099555
 
+	/// Displays the drawdown duration in trading days for one selected index.
 	measure 'Drawdown Duration Card' =
 			
 			IF(
@@ -4346,6 +4350,7 @@ table MeasuresTable
 		displayFolder: Risk\Drawdown
 		lineageTag: 0ca53606-1c1f-4102-86e5-f8ab00b4e0e6
 
+	/// Displays the annualized Sortino ratio as a formatted value for one selected index.
 	measure 'Annualized Sortino Card' =
 			
 			IF(
@@ -4363,6 +4368,7 @@ table MeasuresTable
 		displayFolder: Risk\Risk-Adjusted Return
 		lineageTag: 6876f5bf-4b12-4dfe-a1f9-cef1bab11176
 
+	/// Displays the 95% conditional value at risk as a formatted percentage for one selected index.
 	measure 'CVaR 95 Card' =
 			
 			IF(
@@ -4380,6 +4386,7 @@ table MeasuresTable
 		displayFolder: Risk\Tail Risk
 		lineageTag: 373c2591-63d9-4c71-9f83-8d1c8ccb6693
 
+	/// Displays the probability of loss as a formatted percentage for one selected index.
 	measure 'Loss Probability Card' =
 			
 			IF(
@@ -4397,6 +4404,7 @@ table MeasuresTable
 		displayFolder: Risk\Loss Statistics
 		lineageTag: 92c678eb-3d2d-41e8-bd69-cc739b4500d4
 
+	/// Displays beta relative to the S&P 500 as a formatted value for one selected index.
 	measure 'Beta vs S&P 500 Card' =
 			
 			IF(

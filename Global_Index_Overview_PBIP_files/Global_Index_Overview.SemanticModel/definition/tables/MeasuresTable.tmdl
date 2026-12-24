@@ -23,7 +23,7 @@ table MeasuresTable
 		displayFolder: Performance\Price
 		lineageTag: 27154834-8967-4bd4-8cf7-16b5edb12bb8
 
-	/// Calculates the percentage change between the latest closing value and the previous available trading day's closing value.
+	/// Calculates the percentage change between the latest closing value and the previous available trading day's closing value. It uses the latest and previous available trading dates in the selected date range and is intended for a single index, though it has no single-index check; 'Daily Return %' is the single-index daily return measure used by other measures.
 	measure 'Latest Daily Return %' =
 			
 			VAR LatestTradingDate =
@@ -2188,8 +2188,7 @@ table MeasuresTable
 		displayFolder: Volatility\Rankings
 		lineageTag: 368c3fb8-9ea7-4405-b412-6406879f0d0f
 
-	/// Calculates the population standard deviation of close-to-close daily returns using the latest 30 available trading-day observations.
-	/// 
+	/// Calculates the population standard deviation of close-to-close daily returns using the latest 30 available trading-day observations (not a 30-calendar-day window). Returns blank unless exactly 30 daily returns are available; 'Volatility (30D)' uses a 30-calendar-day window.
 	measure 'Volatility (latest 30 available trading Days)' =
 			
 			VAR CurrentDate =

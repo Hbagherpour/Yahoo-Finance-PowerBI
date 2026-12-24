@@ -1,9 +1,9 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "8672f0eed0feec2a0dad",
   "position": {
-    "x": 493.33333333333331,
-    "y": 183.75,
+    "x": 595.81280788177344,
+    "y": 182.67857142857142,
     "z": 8000,
     "height": 60,
     "width": 300,
@@ -206,6 +206,11 @@
           }
         }
       ]
+    },
+    "syncGroup": {
+      "groupName": "Region",
+      "fieldChanges": true,
+      "filterChanges": true
     },
     "drillFilterOtherVisuals": true
   }

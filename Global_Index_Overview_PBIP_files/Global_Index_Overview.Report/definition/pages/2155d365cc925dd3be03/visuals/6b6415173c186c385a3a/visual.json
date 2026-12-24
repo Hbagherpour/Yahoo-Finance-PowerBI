@@ -1,11 +1,11 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "6b6415173c186c385a3a",
   "position": {
     "x": 1500,
     "y": 35,
     "z": 3000,
-    "height": 30,
+    "height": 35,
     "width": 370,
     "tabOrder": 3000
   },
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "RISK DASHBOARD",
+                    "value": "RISK ",
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontSize": "14pt",

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
   "name": "87eecd4335c053455264",
   "displayName": "Performance",
   "displayOption": "FitToPage",
@@ -30,5 +30,12 @@
         }
       }
     ]
-  }
+  },
+  "visualInteractions": [
+    {
+      "source": "3a1cb47fc54a7274c0d0",
+      "target": "cc1a43b3fe77dd1ce066",
+      "type": "NoFilter"
+    }
+  ]
 }

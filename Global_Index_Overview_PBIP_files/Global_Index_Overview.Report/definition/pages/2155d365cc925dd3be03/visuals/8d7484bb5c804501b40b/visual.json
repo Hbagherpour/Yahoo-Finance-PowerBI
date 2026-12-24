@@ -1,9 +1,9 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "8d7484bb5c804501b40b",
   "position": {
-    "x": 311.23152709359607,
-    "y": 267.33990147783248,
+    "x": 307.1483673208736,
+    "y": 267.840882149349,
     "z": 12000,
     "height": 128.67469879518072,
     "width": 238.55421686746988,
@@ -102,8 +102,13 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#3B82F6'"
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "MeasuresTable"
+                        }
+                      },
+                      "Property": "Maximum Drawdown Card Color"
                     }
                   }
                 }

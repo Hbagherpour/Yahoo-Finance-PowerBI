@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "9eca785bbe13b162da30",
   "position": {
-    "x": 65,
-    "y": 188.75,
+    "x": 159.60591133004925,
+    "y": 189.73522167487687,
     "z": 7000,
-    "height": 50,
-    "width": 400,
+    "height": 50.541871921182263,
+    "width": 311.23152709359607,
     "tabOrder": 6000
   },
   "visual": {
@@ -66,7 +66,7 @@
             "endDate": {
               "expr": {
                 "Literal": {
-                  "Value": "datetime'2026-06-30T00:00:00'"
+                  "Value": "datetime'2026-07-03T00:00:00'"
                 }
               }
             },
@@ -167,7 +167,7 @@
                             },
                             "Right": {
                               "Literal": {
-                                "Value": "datetime'2026-07-01T00:00:00'"
+                                "Value": "datetime'2026-07-04T00:00:00'"
                               }
                             }
                           }
@@ -224,6 +224,11 @@
           }
         }
       ]
+    },
+    "syncGroup": {
+      "groupName": "Date",
+      "fieldChanges": true,
+      "filterChanges": true
     },
     "drillFilterOtherVisuals": true
   }

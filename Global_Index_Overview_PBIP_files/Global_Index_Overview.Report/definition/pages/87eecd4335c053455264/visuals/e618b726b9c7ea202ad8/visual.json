@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "e618b726b9c7ea202ad8",
   "position": {
-    "x": 65,
-    "y": 188.75,
+    "x": 160.935960591133,
+    "y": 187.4076354679803,
     "z": 7000,
-    "height": 50,
-    "width": 400,
+    "height": 50.541871921182263,
+    "width": 319.21182266009851,
     "tabOrder": 6000
   },
   "visual": {
@@ -224,6 +224,11 @@
           }
         }
       ]
+    },
+    "syncGroup": {
+      "groupName": "Date",
+      "fieldChanges": true,
+      "filterChanges": true
     },
     "drillFilterOtherVisuals": true
   }

@@ -1,11 +1,11 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "07e5cc95c7cc4c9b3e2a",
   "position": {
     "x": 1500,
     "y": 35,
     "z": 3000,
-    "height": 30,
+    "height": 35,
     "width": 370,
     "tabOrder": 3000
   },
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "PERFORMANCE DASHBOARD",
+                    "value": "PERFORMANCE ",
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontSize": "14pt",

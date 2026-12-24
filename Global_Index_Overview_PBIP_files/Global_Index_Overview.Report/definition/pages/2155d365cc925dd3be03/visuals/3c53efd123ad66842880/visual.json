@@ -1,9 +1,9 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "3c53efd123ad66842880",
   "position": {
-    "x": 856.63826491092175,
-    "y": 269.18667699457785,
+    "x": 840.48124654093408,
+    "y": 267.840882149349,
     "z": 14000,
     "height": 128.67469879518072,
     "width": 238.55421686746988,
@@ -102,8 +102,13 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#3B82F6'"
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "MeasuresTable"
+                        }
+                      },
+                      "Property": "Annualized Sortino Card Color"
                     }
                   }
                 }

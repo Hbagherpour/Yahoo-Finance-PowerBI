@@ -1,9 +1,9 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "a2468ecf6c2cb77880d4",
   "position": {
-    "x": 305.06024096385545,
-    "y": 267.46987951807228,
+    "x": 309.02819021205551,
+    "y": 267.07299421415053,
     "z": 17000,
     "height": 130.12048192771084,
     "width": 235.66265060240966,
@@ -23,31 +23,16 @@
                       "Entity": "MeasuresTable"
                     }
                   },
-                  "Property": "Volatility (90D)"
+                  "Property": "Annualized Volatility (90D)"
                 }
               },
-              "queryRef": "MeasuresTable.Volatility (90D)",
-              "nativeQueryRef": "Volatility (90D)"
+              "queryRef": "MeasuresTable.Annualized Volatility (90D)",
+              "nativeQueryRef": "Annualized Volatility (90D)"
             }
           ]
         }
       },
       "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "MeasuresTable"
-                  }
-                },
-                "Property": "Volatility (90D)"
-              }
-            },
-            "direction": "Descending"
-          }
-        ],
         "isDefaultSort": true
       }
     },

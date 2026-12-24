@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "cd36abea0db14000dc09",
   "position": {
     "x": 26.952931461601981,
@@ -60,11 +60,11 @@
                       "Entity": "MeasuresTable"
                     }
                   },
-                  "Property": "Volatility (30D)"
+                  "Property": "Annualized Volatility (30D)"
                 }
               },
-              "queryRef": "MeasuresTable.Volatility (30D)",
-              "nativeQueryRef": "Volatility (30D)"
+              "queryRef": "MeasuresTable.Annualized Volatility (30D)",
+              "nativeQueryRef": "Annualized Volatility (30D)"
             }
           ]
         }
@@ -261,7 +261,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'30D VOLATILITY OVER TIME'"
+                  "Value": "'30D ANNUALIZED VOLATILITY OVER TIME'"
                 }
               }
             },

@@ -5341,7 +5341,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Volatility (30D)": {
+			          "Ann. Volatility (30D)": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -5904,38 +5904,60 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "measures_table.volatility_range_": {
+			    "measures_table.scatter_x_axis_max": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "MeasuresTable",
-			          "ConceptualProperty": "Volatility Range %"
+			          "ConceptualProperty": "Scatter X Axis Max"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "volatility range %": {
+			          "scatter x axis max": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "volatility range percentage": {
+			          "axis max": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "x axis max": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "scatter x axis maximum": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.762
+			            "Weight": 0.748
 			          }
 			        },
 			        {
-			          "volatility range pct": {
+			          "x axis maximum": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "axis maximum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
 			          }
 			        }
 			      ]
@@ -12400,38 +12422,30 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "measures_table.regional_annual_return_": {
+			    "measures_table.regional_YTD_return__equalweighted": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "MeasuresTable",
-			          "ConceptualProperty": "Regional Annual Return %"
+			          "ConceptualProperty": "Regional YTD Return % (Equal-Weighted)"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "regional annual return %": {
+			          "regional YTD return % (equal-weighted)": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "regional annual return percentage": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.771
+			          "regional YTD return %": {
+			            "State": "Generated",
+			            "Weight": 0.75
 			          }
 			        },
 			        {
-			          "regional annual return pct": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.748
+			          "regional YTD return % (equal weighted)": {
+			            "State": "Generated",
+			            "Weight": 0.97
 			          }
 			        }
 			      ]
@@ -13086,9 +13100,155 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "measures_table.scatter_x_axis_min": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresTable",
+			          "ConceptualProperty": "Scatter X Axis Min"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "scatter x axis min": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "axis min": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "x axis min": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "scatter x axis minimum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "x axis minimum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "axis minimum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "measures_table.annualized_volatility_90D": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresTable",
+			          "ConceptualProperty": "Annualized Volatility (90D)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "annualized volatility (90D)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "annualized volatility": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "measures_table_has_scatter_x_axis_min": {
+			      "Binding": {
+			        "ConceptualEntity": "MeasuresTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "measures_table": {
+			          "Target": {
+			            "Entity": "measures_table"
+			          }
+			        },
+			        "measures_table.scatter_x_axis_min": {
+			          "Target": {
+			            "Entity": "measures_table.scatter_x_axis_min"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "measures_table"
+			            },
+			            "Object": {
+			              "Role": "measures_table.scatter_x_axis_min"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "measures_tables_have_scatter_x_axis_min"
+			        }
+			      ]
+			    },
+			    "measures_table_has_deepest_market_decline_index": {
+			      "Binding": {
+			        "ConceptualEntity": "MeasuresTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "measures_table": {
+			          "Target": {
+			            "Entity": "measures_table"
+			          }
+			        },
+			        "measures_table.deepest_market_decline_index": {
+			          "Target": {
+			            "Entity": "measures_table.deepest_market_decline_index"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "measures_table"
+			            },
+			            "Object": {
+			              "Role": "measures_table.deepest_market_decline_index"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "measures_tables_have_deepest_market_decline_index"
+			        }
+			      ]
+			    },
 			    "measures_table_has_deepest_market_decline_": {
 			      "Binding": {
 			        "ConceptualEntity": "MeasuresTable"
@@ -13320,7 +13480,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "fact_market_data_has_measures_table_regional_annual_return_": {
+			    "fact_market_data_has_measures_table_regional_YTD_return__equalweighted": {
 			      "Binding": {
 			        "ConceptualEntity": "Fact_MarketData"
 			      },
@@ -13331,9 +13491,9 @@ cultureInfo en-US
 			            "Entity": "fact_market_data"
 			          }
 			        },
-			        "measures_table.regional_annual_return_": {
+			        "measures_table.regional_YTD_return__equalweighted": {
 			          "Target": {
-			            "Entity": "measures_table.regional_annual_return_"
+			            "Entity": "measures_table.regional_YTD_return__equalweighted"
 			          }
 			        }
 			      },
@@ -13344,16 +13504,16 @@ cultureInfo en-US
 			              "Role": "fact_market_data"
 			            },
 			            "Object": {
-			              "Role": "measures_table.regional_annual_return_"
+			              "Role": "measures_table.regional_YTD_return__equalweighted"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "fact_market_data_have_regional_annual_return_"
+			          "ID": "fact_market_data_have_regional_YTD_return__equalweighted"
 			        }
 			      ]
 			    },
-			    "dim_index_has_measures_table_regional_annual_return_": {
+			    "dim_index_has_measures_table_regional_YTD_return__equalweighted": {
 			      "Binding": {
 			        "ConceptualEntity": "Dim_Index"
 			      },
@@ -13364,9 +13524,9 @@ cultureInfo en-US
 			            "Entity": "dim_index"
 			          }
 			        },
-			        "measures_table.regional_annual_return_": {
+			        "measures_table.regional_YTD_return__equalweighted": {
 			          "Target": {
-			            "Entity": "measures_table.regional_annual_return_"
+			            "Entity": "measures_table.regional_YTD_return__equalweighted"
 			          }
 			        }
 			      },
@@ -13377,12 +13537,12 @@ cultureInfo en-US
 			              "Role": "dim_index"
 			            },
 			            "Object": {
-			              "Role": "measures_table.regional_annual_return_"
+			              "Role": "measures_table.regional_YTD_return__equalweighted"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "dim_indices_have_regional_annual_return_"
+			          "ID": "dim_indices_have_regional_YTD_return__equalweighted"
 			        }
 			      ]
 			    },
@@ -17161,7 +17321,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "measures_table_has_volatility_range_": {
+			    "measures_table_has_scatter_x_axis_max": {
 			      "Binding": {
 			        "ConceptualEntity": "MeasuresTable"
 			      },
@@ -17172,9 +17332,9 @@ cultureInfo en-US
 			            "Entity": "measures_table"
 			          }
 			        },
-			        "measures_table.volatility_range_": {
+			        "measures_table.scatter_x_axis_max": {
 			          "Target": {
-			            "Entity": "measures_table.volatility_range_"
+			            "Entity": "measures_table.scatter_x_axis_max"
 			          }
 			        }
 			      },
@@ -17185,12 +17345,12 @@ cultureInfo en-US
 			              "Role": "measures_table"
 			            },
 			            "Object": {
-			              "Role": "measures_table.volatility_range_"
+			              "Role": "measures_table.scatter_x_axis_max"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "measures_tables_have_volatility_range_"
+			          "ID": "measures_tables_have_scatter_x_axis_max"
 			        }
 			      ]
 			    },
@@ -20353,7 +20513,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "measures_table_has_deepest_market_decline_index": {
+			    "measures_table_has_annualized_volatility_90D": {
 			      "Binding": {
 			        "ConceptualEntity": "MeasuresTable"
 			      },
@@ -20364,9 +20524,9 @@ cultureInfo en-US
 			            "Entity": "measures_table"
 			          }
 			        },
-			        "measures_table.deepest_market_decline_index": {
+			        "measures_table.annualized_volatility_90D": {
 			          "Target": {
-			            "Entity": "measures_table.deepest_market_decline_index"
+			            "Entity": "measures_table.annualized_volatility_90D"
 			          }
 			        }
 			      },
@@ -20377,12 +20537,12 @@ cultureInfo en-US
 			              "Role": "measures_table"
 			            },
 			            "Object": {
-			              "Role": "measures_table.deepest_market_decline_index"
+			              "Role": "measures_table.annualized_volatility_90D"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "measures_tables_have_deepest_market_decline_index"
+			          "ID": "measures_tables_have_annualized_volatility_90D"
 			        }
 			      ]
 			    },

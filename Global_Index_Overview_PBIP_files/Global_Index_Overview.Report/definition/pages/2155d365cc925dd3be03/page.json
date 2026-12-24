@@ -1,9 +1,9 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
   "name": "2155d365cc925dd3be03",
   "displayName": "Risk",
   "displayOption": "FitToPage",
-  "height": 1080,
+  "height": 1122,
   "width": 1920,
   "objects": {
     "background": [
@@ -30,5 +30,32 @@
         }
       }
     ]
-  }
+  },
+  "visualInteractions": [
+    {
+      "source": "fa506aaa8f76664b81fc",
+      "target": "3d14f27e9889bd818b8b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "fa506aaa8f76664b81fc",
+      "target": "6ca8808a73e2674a0131",
+      "type": "NoFilter"
+    },
+    {
+      "source": "fa506aaa8f76664b81fc",
+      "target": "2645d2267dda3a8da50c",
+      "type": "NoFilter"
+    },
+    {
+      "source": "fa506aaa8f76664b81fc",
+      "target": "e6261d143bfb2ed87b6d",
+      "type": "NoFilter"
+    },
+    {
+      "source": "fa506aaa8f76664b81fc",
+      "target": "6ce375060c3d2023f030",
+      "type": "NoFilter"
+    }
+  ]
 }

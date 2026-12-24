@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "1f10e9202537cdad060c",
   "position": {
     "x": 29.683766690091357,
     "y": 767.73014757554472,
-    "z": 19000,
+    "z": 16000,
     "height": 294.13914265635981,
     "width": 607.16795502459593,
-    "tabOrder": 19000
+    "tabOrder": 16000
   },
   "visual": {
     "visualType": "pivotTable",
@@ -61,8 +61,8 @@
                 }
               },
               "queryRef": "MeasuresTable.Average Market Volatility (30D)",
-              "nativeQueryRef": "Volatility (30D)",
-              "displayName": "Volatility (30D)"
+              "nativeQueryRef": "Ann. Volatility (30D)",
+              "displayName": "Ann. Volatility (30D)"
             },
             {
               "field": {

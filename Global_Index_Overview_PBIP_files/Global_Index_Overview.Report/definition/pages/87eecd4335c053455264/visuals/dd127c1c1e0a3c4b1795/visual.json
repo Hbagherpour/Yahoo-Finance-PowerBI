@@ -1,9 +1,9 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "dd127c1c1e0a3c4b1795",
   "position": {
     "x": 64.285714285714292,
-    "y": 267.14285714285717,
+    "y": 267.06349206349211,
     "z": 11000,
     "height": 130,
     "width": 270,
@@ -94,7 +94,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "25D"
+                  "Value": "23D"
                 }
               }
             },

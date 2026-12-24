@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
   "name": "7b608d8b466b550d561a",
   "displayName": "Volatility",
   "displayOption": "FitToPage",
@@ -36,6 +36,11 @@
       "source": "7f0e96e67010062e6714",
       "target": "4ecea7928cc99a035d5d",
       "type": "DataFilter"
+    },
+    {
+      "source": "57fe28c004a1d7c7f16e",
+      "target": "7f0e96e67010062e6714",
+      "type": "NoFilter"
     }
   ]
 }

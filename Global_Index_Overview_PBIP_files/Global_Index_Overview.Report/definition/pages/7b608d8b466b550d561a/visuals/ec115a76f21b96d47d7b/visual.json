@@ -1,9 +1,9 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "ec115a76f21b96d47d7b",
   "position": {
     "x": 40.481927710843372,
-    "y": 266.02409638554218,
+    "y": 267.79588578041557,
     "z": 11000,
     "height": 128.67469879518072,
     "width": 238.55421686746988,
@@ -23,31 +23,16 @@
                       "Entity": "MeasuresTable"
                     }
                   },
-                  "Property": "Volatility (30D)"
+                  "Property": "Annualized Volatility (30D)"
                 }
               },
-              "queryRef": "MeasuresTable.Volatility (30D)",
-              "nativeQueryRef": "Volatility (30D)"
+              "queryRef": "MeasuresTable.Annualized Volatility (30D)",
+              "nativeQueryRef": "Annualized Volatility (30D)"
             }
           ]
         }
       },
       "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "MeasuresTable"
-                  }
-                },
-                "Property": "Volatility (30D)"
-              }
-            },
-            "direction": "Descending"
-          }
-        ],
         "isDefaultSort": true
       }
     },

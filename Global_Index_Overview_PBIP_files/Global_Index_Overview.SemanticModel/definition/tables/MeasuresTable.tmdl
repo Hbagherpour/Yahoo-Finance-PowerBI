@@ -4598,6 +4598,105 @@ table MeasuresTable
 		displayFolder: Risk\Drawdown
 		lineageTag: dd1d14f0-f105-4fc3-b7fa-1209b5764841
 
+	/// Upper limit for the X-axis of the return and volatility map, set 10% above the highest selected-period annualized volatility.
+	measure 'Scatter X Axis Max' =
+			
+			MAXX (
+			    ALLSELECTED ( 'Dim_Index'[Index] ),
+			    [Annualized Volatility (Selected Period)]
+			) * 1.05
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Performance\Visual Helpers
+		lineageTag: 8ffe8f2b-cf4c-4031-9ad8-b2fe88c08509
+
+	/// Lower limit for the X-axis of the return and volatility map, set 10% below the lowest selected-period annualized volatility.
+	measure 'Scatter X Axis Min' =
+			
+			MINX (
+			    ALLSELECTED ( 'Dim_Index'[Index] ),
+			    [Annualized Volatility (Selected Period)]
+			) * 0.9
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Performance\Visual Helpers
+		lineageTag: 0f91136e-43af-4ebd-8230-1a82d3576790
+
+	/// Annualizes the latest 90-day daily volatility using an assumed 252 trading days per year.
+	measure 'Annualized Volatility (90D)' =
+			
+			VAR DailyVolatility = [Volatility (90D)]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( DailyVolatility ),
+			        DailyVolatility * SQRT ( 252 )
+			    )
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Volatility\Annualized
+		lineageTag: df29b8fb-3528-4745-8733-784d6c2a902c
+
+	/// Returns a hexadecimal color code for conditional formatting of the Current Drawdown KPI card. Displays red for negative drawdown, green when the index is at its peak, and blue when multiple indices are in scope or the drawdown value is unavailable.
+	measure 'Current Drawdown Card Color' =
+			
+			VAR Drawdown = [Current Drawdown %]
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        NOT HASONEVALUE('Dim_Index'[Index]), "#3B82F6",
+			        ISBLANK(Drawdown), "#3B82F6",
+			        Drawdown < 0, "#F87171",
+			        Drawdown = 0, "#4ADE80",
+			        "#3B82F6"
+			    )
+		displayFolder: Risk\Conditional Formatting
+		lineageTag: 03ddcd5b-dd85-4800-8331-7778a60d56ad
+
+	/// Returns a hexadecimal color code for conditional formatting of the Maximum Drawdown KPI card. Red indicates a historical drawdown, green indicates zero drawdown, and blue indicates multiple indices or unavailable data.
+	measure 'Maximum Drawdown Card Color' =
+			
+			VAR Drawdown = [Maximum Drawdown %]
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        NOT HASONEVALUE('Dim_Index'[Index]), "#3B82F6",
+			        ISBLANK(Drawdown), "#3B82F6",
+			        Drawdown < 0, "#F87171",
+			        Drawdown = 0, "#4ADE80",
+			        "#3B82F6"
+			    )
+		displayFolder: Risk\Conditional Formatting
+		lineageTag: 3a7e4892-d331-4480-9d1b-777afdfbc216
+
+	/// Returns a hexadecimal color code for conditional formatting of the Annualized Sortino Ratio KPI card. Green indicates a positive ratio, red indicates a negative ratio, and blue indicates zero, unavailable data, or multiple indices in scope.
+	measure 'Annualized Sortino Card Color' =
+			
+			VAR Sortino = [Annualized Sortino Ratio]
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        NOT HASONEVALUE('Dim_Index'[Index]), "#3B82F6",
+			        ISBLANK(Sortino), "#3B82F6",
+			        Sortino < 0, "#F87171",
+			        Sortino > 0, "#4ADE80",
+			        "#3B82F6"
+			    )
+		displayFolder: Risk\Conditional Formatting
+		lineageTag: 8c06cb88-ceb5-4b33-945d-b84f9f9cb92f
+
+	/// Returns a hexadecimal color code for conditional formatting of the Daily CVaR 95% KPI card. Red indicates a negative tail return, green indicates a positive tail return, and blue indicates zero, unavailable data, or multiple indices in scope.
+	measure 'CVaR 95% Card Color' =
+			
+			VAR CVaR = [CVaR 95%]
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        NOT HASONEVALUE('Dim_Index'[Index]), "#3B82F6",
+			        ISBLANK(CVaR), "#3B82F6",
+			        CVaR < 0, "#F87171",
+			        CVaR > 0, "#4ADE80",
+			        "#3B82F6"
+			    )
+		displayFolder: Risk\Conditional Formatting
+		lineageTag: d2d29b71-2594-4cca-a8bb-ac92405e94ad
+
 	column Value
 		isHidden
 		formatString: 0

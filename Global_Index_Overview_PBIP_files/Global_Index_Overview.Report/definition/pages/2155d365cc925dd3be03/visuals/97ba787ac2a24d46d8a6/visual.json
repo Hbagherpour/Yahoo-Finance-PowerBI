@@ -1,9 +1,9 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "97ba787ac2a24d46d8a6",
   "position": {
-    "x": 1116.7208480565371,
-    "y": 268.66431095406364,
+    "x": 1107.1476861509643,
+    "y": 267.840882149349,
     "z": 15000,
     "height": 128.67469879518072,
     "width": 238.55421686746988,
@@ -102,8 +102,13 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#3B82F6'"
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "MeasuresTable"
+                        }
+                      },
+                      "Property": "CVaR 95% Card Color"
                     }
                   }
                 }

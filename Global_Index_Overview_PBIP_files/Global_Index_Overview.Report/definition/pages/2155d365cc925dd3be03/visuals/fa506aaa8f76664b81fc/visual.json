@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "fa506aaa8f76664b81fc",
   "position": {
-    "x": 1150,
-    "y": 183.75,
+    "x": 1498.9655172413795,
+    "y": 182.73399014778326,
     "z": 10000,
-    "height": 60,
-    "width": 400,
+    "height": 59.85221674876847,
+    "width": 300.59113300492612,
     "tabOrder": 9000
   },
   "visual": {
@@ -161,27 +161,6 @@
                                 "Value": "'FTSE 100'"
                               }
                             }
-                          ],
-                          [
-                            {
-                              "Literal": {
-                                "Value": "'Nikkei 225'"
-                              }
-                            }
-                          ],
-                          [
-                            {
-                              "Literal": {
-                                "Value": "'S&P/ASX 20'"
-                              }
-                            }
-                          ],
-                          [
-                            {
-                              "Literal": {
-                                "Value": "'Tadawul All Shares Index'"
-                              }
-                            }
                           ]
                         ]
                       }
@@ -199,7 +178,7 @@
             "selectAllCheckboxEnabled": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -207,6 +186,13 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "strictSingleSelect": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }

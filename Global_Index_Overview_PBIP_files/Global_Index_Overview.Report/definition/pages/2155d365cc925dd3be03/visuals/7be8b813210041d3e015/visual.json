@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "7be8b813210041d3e015",
   "position": {
     "x": 1198.4905660377358,
@@ -81,7 +81,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'''MeasuresTable''[Treynor Ratio]'"
+                                "Value": "'''MeasuresTable''[Annualized Sharpe Ratio]'"
                               }
                             }
                           ]
@@ -109,7 +109,7 @@
                                 "0": [
                                   {
                                     "Literal": {
-                                      "Value": "'''MeasuresTable''[Treynor Ratio]'"
+                                      "Value": "'''MeasuresTable''[Annualized Sharpe Ratio]'"
                                     }
                                   }
                                 ]
@@ -133,7 +133,7 @@
                         },
                         "valueMap": [
                           {
-                            "0": "Treynor Ratio"
+                            "0": "Annualized Sharpe Ratio"
                           }
                         ]
                       }

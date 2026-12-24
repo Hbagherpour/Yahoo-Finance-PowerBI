@@ -2143,6 +2143,7 @@ table MeasuresTable
 			            AverageVolatility
 			        )
 			    )
+		formatString: 0.00
 		displayFolder: Volatility\Advanced
 		lineageTag: 620dbdcb-bd19-4fd8-96bd-8d1ab5dbe126
 

@@ -1,9 +1,9 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
   "name": "719cde36021b0a267d26",
   "displayName": "Market Overview",
   "displayOption": "FitToPage",
-  "height": 1080,
+  "height": 1100,
   "width": 1920,
   "objects": {
     "background": [

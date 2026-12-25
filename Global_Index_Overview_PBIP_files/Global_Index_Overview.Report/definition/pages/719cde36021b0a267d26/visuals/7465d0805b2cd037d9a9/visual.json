@@ -21,6 +21,7 @@
                   {
                     "value": "MARKET OVERVIEW",
                     "textStyle": {
+                      "fontWeight": "bold",
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "14pt",
                       "color": "#3b82f6"

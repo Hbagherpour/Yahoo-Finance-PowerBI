@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "b598e135c933756ca6a9",
   "position": {
-    "x": 365.71428571428572,
-    "y": 267.06349206349211,
+    "x": 1286.7013478489789,
+    "y": 259.28733094035641,
     "z": 12000,
     "height": 130,
     "width": 280,
@@ -23,31 +23,17 @@
                       "Entity": "MeasuresTable"
                     }
                   },
-                  "Property": "YTD Return %"
+                  "Property": "Number of Outperforming Markets"
                 }
               },
-              "queryRef": "MeasuresTable.YTD Return %",
-              "nativeQueryRef": "YTD Return %"
+              "queryRef": "MeasuresTable.Number of Outperforming Markets",
+              "nativeQueryRef": "Markets Above Average",
+              "displayName": "Markets Above Average"
             }
           ]
         }
       },
       "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "MeasuresTable"
-                  }
-                },
-                "Property": "YTD Return %"
-              }
-            },
-            "direction": "Descending"
-          }
-        ],
         "isDefaultSort": true
       }
     },

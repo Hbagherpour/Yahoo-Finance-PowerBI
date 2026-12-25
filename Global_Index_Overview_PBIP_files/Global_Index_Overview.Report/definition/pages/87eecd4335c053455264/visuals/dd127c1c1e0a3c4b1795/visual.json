@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "dd127c1c1e0a3c4b1795",
   "position": {
-    "x": 64.285714285714292,
-    "y": 267.06349206349211,
+    "x": 981.88250567420437,
+    "y": 259.28733094035641,
     "z": 11000,
     "height": 130,
     "width": 270,
@@ -23,31 +23,17 @@
                       "Entity": "MeasuresTable"
                     }
                   },
-                  "Property": "Selected-period Return %"
+                  "Property": "Regional YTD Return % (Equal-Weighted)"
                 }
               },
-              "queryRef": "MeasuresTable.Selected-period Return %",
-              "nativeQueryRef": "Selected-period Return %"
+              "queryRef": "MeasuresTable.Regional YTD Return % (Equal-Weighted)",
+              "nativeQueryRef": "Avg YTD Return (Equal-Weighted)",
+              "displayName": "Avg YTD Return (Equal-Weighted)"
             }
           ]
         }
       },
       "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "MeasuresTable"
-                  }
-                },
-                "Property": "Selected-period Return %"
-              }
-            },
-            "direction": "Descending"
-          }
-        ],
         "isDefaultSort": true
       }
     },
@@ -115,7 +101,7 @@
                                       "Entity": "MeasuresTable"
                                     }
                                   },
-                                  "Property": "Selected-period Return %"
+                                  "Property": "Regional YTD Return % (Equal-Weighted)"
                                 }
                               },
                               "Right": {
@@ -142,7 +128,7 @@
                                       "Entity": "MeasuresTable"
                                     }
                                   },
-                                  "Property": "Selected-period Return %"
+                                  "Property": "Regional YTD Return % (Equal-Weighted)"
                                 }
                               },
                               "Right": {
@@ -169,7 +155,7 @@
                                       "Entity": "MeasuresTable"
                                     }
                                   },
-                                  "Property": "Selected-period Return %"
+                                  "Property": "Regional YTD Return % (Equal-Weighted)"
                                 }
                               },
                               "Right": {
@@ -196,7 +182,7 @@
                                       "Entity": "MeasuresTable"
                                     }
                                   },
-                                  "Property": "Selected-period Return %"
+                                  "Property": "Regional YTD Return % (Equal-Weighted)"
                                 }
                               },
                               "Right": {

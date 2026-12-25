@@ -4697,6 +4697,13 @@ table MeasuresTable
 		displayFolder: Risk\Conditional Formatting
 		lineageTag: d2d29b71-2594-4cca-a8bb-ac92405e94ad
 
+	/// Title text for the monthly returns heatmap, showing the selected year.
+	measure 'Monthly Returns Title' =
+			
+			"MONTHLY RETURNS (%) — Year " & SELECTEDVALUE ( 'Calendar'[Year], "SELECT A YEAR" )
+		displayFolder: Performance\Visual Helpers
+		lineageTag: e796b48c-1a7e-4945-8716-8a0ccfd72df8
+
 	column Value
 		isHidden
 		formatString: 0

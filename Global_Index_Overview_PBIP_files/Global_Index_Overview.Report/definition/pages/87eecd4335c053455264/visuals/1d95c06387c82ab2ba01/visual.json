@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "1d95c06387c82ab2ba01",
   "position": {
-    "x": 1600,
-    "y": 267.06349206349211,
+    "x": 1601.5201900237535,
+    "y": 259.28733094035641,
     "z": 20000,
     "height": 130,
     "width": 270,
-    "tabOrder": 20000
+    "tabOrder": 19000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "MeasuresTable.Performance Spread %",
-              "nativeQueryRef": "Performance Spread %"
+              "nativeQueryRef": "Performance Spread (pp)",
+              "displayName": "Performance Spread (pp)"
             }
           ]
         }

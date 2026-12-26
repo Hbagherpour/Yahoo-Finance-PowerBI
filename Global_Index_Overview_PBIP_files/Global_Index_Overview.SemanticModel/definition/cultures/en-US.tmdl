@@ -13650,23 +13650,279 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "measures_table.monthly_returns_title": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresTable",
+			          "ConceptualProperty": "Monthly Returns Title"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "monthly returns title": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "title": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "returns title": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "monthly return designation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "return designation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "monthly return name": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "monthly return award": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "monthly return call": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "monthly return heading": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "monthly return label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "designation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "return name": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "return award": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "measures_table.tooltip_index_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MeasuresTable",
+			          "ConceptualProperty": "Tooltip Index Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tooltip index name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tooltip index": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "index name": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "tooltip index nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "tooltip index title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "tooltip index label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "tooltip index tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "index nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "index title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "index label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "index tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "tooltip directory": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "tooltip catalogue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
-			    "fact_market_data_has_dim_index": {
+			    "calendar_has_measures_table_monthly_returns_title": {
 			      "Binding": {
-			        "ConceptualEntity": "Fact_MarketData"
+			        "ConceptualEntity": "Calendar"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "fact_market_data": {
+			        "calendar": {
 			          "Target": {
-			            "Entity": "fact_market_data"
+			            "Entity": "calendar"
 			          }
 			        },
-			        "dim_index": {
+			        "measures_table.monthly_returns_title": {
 			          "Target": {
-			            "Entity": "dim_index"
+			            "Entity": "measures_table.monthly_returns_title"
 			          }
 			        }
 			      },
@@ -13674,28 +13930,15 @@ cultureInfo en-US
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "fact_market_data"
+			              "Role": "calendar"
 			            },
 			            "Object": {
-			              "Role": "dim_index"
+			              "Role": "measures_table.monthly_returns_title"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "fact_market_data_have_dim_indices"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_index"
-			            },
-			            "Object": {
-			              "Role": "fact_market_data"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_indices_have_fact_market_data"
+			          "ID": "calendars_have_monthly_returns_title"
 			        }
 			      ]
 			    },
@@ -21224,6 +21467,85 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dim_indices_are_in_countries"
+			        }
+			      ]
+			    },
+			    "dim_index_has_measures_table_tooltip_index_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Index"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_index": {
+			          "Target": {
+			            "Entity": "dim_index"
+			          }
+			        },
+			        "measures_table.tooltip_index_name": {
+			          "Target": {
+			            "Entity": "measures_table.tooltip_index_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_index"
+			            },
+			            "Object": {
+			              "Role": "measures_table.tooltip_index_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_indices_have_tooltip_index_name"
+			        }
+			      ]
+			    },
+			    "fact_market_data_has_dim_index": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_MarketData"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_market_data": {
+			          "Target": {
+			            "Entity": "fact_market_data"
+			          }
+			        },
+			        "dim_index": {
+			          "Target": {
+			            "Entity": "dim_index"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_market_data"
+			            },
+			            "Object": {
+			              "Role": "dim_index"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_market_data_have_dim_indices"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_index"
+			            },
+			            "Object": {
+			              "Role": "fact_market_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_indices_have_fact_market_data"
 			        }
 			      ]
 			    },

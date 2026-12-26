@@ -60,17 +60,17 @@
     {
       "source": "9f8b51fe09c960ec2631",
       "target": "57fe28c004a1d7c7f16e",
-      "type": "NoFilter"
+      "type": "DataFilter"
     },
     {
       "source": "ea8fe478203c4a71b6aa",
       "target": "9f8b51fe09c960ec2631",
-      "type": "NoFilter"
+      "type": "DataFilter"
     },
     {
       "source": "ea8fe478203c4a71b6aa",
       "target": "57fe28c004a1d7c7f16e",
-      "type": "NoFilter"
+      "type": "DataFilter"
     },
     {
       "source": "9eca785bbe13b162da30",

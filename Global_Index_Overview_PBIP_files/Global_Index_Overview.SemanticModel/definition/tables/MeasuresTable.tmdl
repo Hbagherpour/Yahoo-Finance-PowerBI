@@ -4704,6 +4704,16 @@ table MeasuresTable
 		displayFolder: Performance\Visual Helpers
 		lineageTag: e796b48c-1a7e-4945-8716-8a0ccfd72df8
 
+	/// Returns the selected index name within the tooltip filter context. Displays Market Snapshot when no unique index is available.
+	measure 'Tooltip Index Name' =
+			
+			SELECTEDVALUE(
+			    'Dim_Index'[Index],
+			    "Market Snapshot"
+			)
+		displayFolder: Tooltips
+		lineageTag: ab0095ac-6d05-4e79-bce3-fa69be820d5f
+
 	column Value
 		isHidden
 		formatString: 0

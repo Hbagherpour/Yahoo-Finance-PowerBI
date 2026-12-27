@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "3d14f27e9889bd818b8b",
   "position": {
     "x": 1193.0541871921182,
     "y": 412.3152709359606,
-    "z": 18000,
+    "z": 17000,
     "height": 363.10344827586204,
     "width": 710.2463054187192,
-    "tabOrder": 18000
+    "tabOrder": 17000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -313,6 +313,19 @@
                       "Value": "'#F3F4F6'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "section": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ac0285089b63d4bed260'"
                 }
               }
             }

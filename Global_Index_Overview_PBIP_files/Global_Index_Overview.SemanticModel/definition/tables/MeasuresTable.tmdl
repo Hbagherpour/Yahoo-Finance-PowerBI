@@ -4714,6 +4714,41 @@ table MeasuresTable
 		displayFolder: Tooltips
 		lineageTag: ab0095ac-6d05-4e79-bce3-fa69be820d5f
 
+	/// Returns a HEX color based on the 30-day volatility Z-Score, distinguishing below-normal, normal, elevated and unusually high volatility conditions.
+	measure 'Volatility Z-Score Color' =
+			
+			VAR ZScore = [Volatility Z-Score (30D)]
+			
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        ISBLANK(ZScore), "#9CA3AF",
+			        ZScore < -1, "#3B82F6",
+			        ZScore < 1, "#9CA3AF",
+			        ZScore < 2, "#F59E0B",
+			        "#EF4444"
+			    )
+		displayFolder: Volatility\Conditional Formatting
+		lineageTag: 06243489-d509-4347-99ea-3a2098b032c5
+
+	/// Returns a HEX color corresponding to the current volatility regime, providing consistent visual classification of volatility conditions.
+	measure 'Volatility Regime Color' =
+			
+			VAR Regime = [Volatility Regime]
+			
+			RETURN
+			    SWITCH(
+			        Regime,
+			        "Extreme High", "#EF4444",
+			        "High",         "#F59E0B",
+			        "Normal",       "#9CA3AF",
+			        "Low",          "#3B82F6",
+			        "Extreme Low",  "#22D3EE",
+			        "#9CA3AF"
+			    )
+		displayFolder: Volatility\Conditional Formatting
+		lineageTag: 9b359220-d408-40e3-afa3-3d34f052e3f7
+
 	column Value
 		isHidden
 		formatString: 0

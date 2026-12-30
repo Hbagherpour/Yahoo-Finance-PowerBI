@@ -14249,6 +14249,52 @@ cultureInfo en-US
 			    }
 			  },
 			  "Relationships": {
+			    "fact_market_data_has_dim_index": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_MarketData"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_market_data": {
+			          "Target": {
+			            "Entity": "fact_market_data"
+			          }
+			        },
+			        "dim_index": {
+			          "Target": {
+			            "Entity": "dim_index"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_market_data"
+			            },
+			            "Object": {
+			              "Role": "dim_index"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_market_data_have_dim_indices"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_index"
+			            },
+			            "Object": {
+			              "Role": "fact_market_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_indices_have_fact_market_data"
+			        }
+			      ]
+			    },
 			    "measures_table_has_risk_score_tooltip": {
 			      "Binding": {
 			        "ConceptualEntity": "MeasuresTable"
@@ -21939,52 +21985,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dim_indices_are_in_countries"
-			        }
-			      ]
-			    },
-			    "fact_market_data_has_dim_index": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_MarketData"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_market_data": {
-			          "Target": {
-			            "Entity": "fact_market_data"
-			          }
-			        },
-			        "dim_index": {
-			          "Target": {
-			            "Entity": "dim_index"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_market_data"
-			            },
-			            "Object": {
-			              "Role": "dim_index"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_market_data_have_dim_indices"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_index"
-			            },
-			            "Object": {
-			              "Role": "fact_market_data"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_indices_have_fact_market_data"
 			        }
 			      ]
 			    },

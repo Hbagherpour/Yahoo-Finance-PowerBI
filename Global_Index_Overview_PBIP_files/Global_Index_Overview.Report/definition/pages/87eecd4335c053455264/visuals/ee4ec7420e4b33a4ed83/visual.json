@@ -83,7 +83,8 @@
                 }
               },
               "queryRef": "Sum(Fact_MarketData.Close)",
-              "nativeQueryRef": "Max of Close"
+              "nativeQueryRef": "Closing Index Level",
+              "displayName": "Closing Index Level"
             },
             {
               "field": {
@@ -349,6 +350,46 @@
               "expr": {
                 "Literal": {
                   "Value": "'Default'"
+                }
+              }
+            },
+            "themedBackground": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#121826'"
+                    }
+                  }
+                }
+              }
+            },
+            "themedTitleFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#9CA3AF'"
+                    }
+                  }
+                }
+              }
+            },
+            "themedValueFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F1F5F9'"
+                    }
+                  }
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }

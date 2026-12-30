@@ -4856,10 +4856,9 @@ table MeasuresTable
 			            NumberOfIndices - 1
 			        ) * 100
 			    )
+		formatString: 0.0
 		displayFolder: Risk\Risk Rankings & KPIs
 		lineageTag: ebe3812f-9b5c-48a4-9c2c-1c371ccae921
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column Value
 		isHidden

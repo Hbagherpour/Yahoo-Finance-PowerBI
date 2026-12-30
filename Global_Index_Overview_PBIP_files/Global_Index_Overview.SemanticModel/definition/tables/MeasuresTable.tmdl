@@ -4749,6 +4749,118 @@ table MeasuresTable
 		displayFolder: Volatility\Conditional Formatting
 		lineageTag: 9b359220-d408-40e3-afa3-3d34f052e3f7
 
+	/// Calculates the composite risk score for the hovered index against its eligible market peers, removing the individual index filter while retaining the available geographical and date filters. Designed for report page tooltips.
+	measure 'Risk Score (Tooltip)' =
+			
+			VAR CurrentIndex =
+			    SELECTEDVALUE('Dim_Index'[Index])
+			
+			VAR PeerMetrics =
+			    CALCULATETABLE(
+			        ADDCOLUMNS(
+			            VALUES('Dim_Index'[Index]),
+			            "@Volatility",
+			                CALCULATE([Annualized Volatility (Selected Period)]),
+			            "@Drawdown",
+			                CALCULATE([Maximum Drawdown %]),
+			            "@CVaR",
+			                CALCULATE([CVaR 95%]),
+			            "@LossProbability",
+			                CALCULATE([Loss Probability %])
+			        ),
+			        REMOVEFILTERS('Dim_Index'[Index])
+			    )
+			
+			VAR IndexUniverse =
+			    FILTER(
+			        PeerMetrics,
+			        NOT ISBLANK([@Volatility])
+			            && NOT ISBLANK([@Drawdown])
+			            && NOT ISBLANK([@CVaR])
+			            && NOT ISBLANK([@LossProbability])
+			    )
+			
+			VAR NumberOfIndices =
+			    COUNTROWS(IndexUniverse)
+			
+			VAR CurrentIndexRow =
+			    FILTER(
+			        IndexUniverse,
+			        'Dim_Index'[Index] = CurrentIndex
+			    )
+			
+			VAR CurrentVolatility =
+			    MAXX(CurrentIndexRow, [@Volatility])
+			
+			VAR CurrentDrawdown =
+			    MAXX(CurrentIndexRow, [@Drawdown])
+			
+			VAR CurrentCVaR =
+			    MAXX(CurrentIndexRow, [@CVaR])
+			
+			VAR CurrentLossProbability =
+			    MAXX(CurrentIndexRow, [@LossProbability])
+			
+			VAR VolatilityRank =
+			    RANKX(
+			        IndexUniverse,
+			        [@Volatility],
+			        CurrentVolatility,
+			        ASC,
+			        SKIP
+			    )
+			
+			VAR DrawdownRank =
+			    RANKX(
+			        IndexUniverse,
+			        [@Drawdown],
+			        CurrentDrawdown,
+			        DESC,
+			        SKIP
+			    )
+			
+			VAR CVaRRank =
+			    RANKX(
+			        IndexUniverse,
+			        [@CVaR],
+			        CurrentCVaR,
+			        DESC,
+			        SKIP
+			    )
+			
+			VAR LossProbabilityRank =
+			    RANKX(
+			        IndexUniverse,
+			        [@LossProbability],
+			        CurrentLossProbability,
+			        ASC,
+			        SKIP
+			    )
+			
+			VAR CompositeRank =
+			    DIVIDE(
+			        VolatilityRank
+			            + DrawdownRank
+			            + CVaRRank
+			            + LossProbabilityRank,
+			        4
+			    )
+			
+			RETURN
+			    IF(
+			        HASONEVALUE('Dim_Index'[Index])
+			            && NumberOfIndices > 1
+			            && COUNTROWS(CurrentIndexRow) = 1,
+			        DIVIDE(
+			            CompositeRank - 1,
+			            NumberOfIndices - 1
+			        ) * 100
+			    )
+		displayFolder: Risk\Risk Rankings & KPIs
+		lineageTag: ebe3812f-9b5c-48a4-9c2c-1c371ccae921
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	column Value
 		isHidden
 		formatString: 0

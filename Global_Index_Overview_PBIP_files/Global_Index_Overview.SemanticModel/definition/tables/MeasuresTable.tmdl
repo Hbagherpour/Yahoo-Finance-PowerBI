@@ -4860,6 +4860,94 @@ table MeasuresTable
 		displayFolder: Risk\Risk Rankings & KPIs
 		lineageTag: ebe3812f-9b5c-48a4-9c2c-1c371ccae921
 
+	/// Returns a dynamic title for the cumulative return chart based on the number and identity of eligible indices in the current filter context.
+	measure 'Cumulative Return Chart Title' =
+			
+			VAR EligibleIndices =
+			    FILTER(
+			        VALUES('Dim_Index'[Index]),
+			        NOT ISBLANK(
+			            CALCULATE([Cumulative Return %])
+			        )
+			    )
+			
+			VAR IndexCount =
+			    COALESCE(COUNTROWS(EligibleIndices), 0)
+			
+			VAR SelectedIndex =
+			    MAXX(
+			        EligibleIndices,
+			        'Dim_Index'[Index]
+			    )
+			
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        IndexCount = 0,
+			            "CUMULATIVE RETURN: NO MATCHING DATA",
+			        IndexCount = 1,
+			            "CUMULATIVE RETURN: " & UPPER(SelectedIndex),
+			        IndexCount >= 5,
+			            "CUMULATIVE RETURN: TOP 5 PERFORMERS",
+			        "CUMULATIVE RETURN: "
+			            & FORMAT(IndexCount, "0")
+			            & " SELECTED INDICES"
+			    )
+		displayFolder: Dynamic Titles\Performance
+		lineageTag: 087383c0-2ecc-4196-99a0-55b4eb30fc84
+
+	/// Dynamically displays the selected market index in the Daily Returns Over Time chart title. Provides clear guidance when multiple indices are available or no index matches the current filter context.
+	measure 'Daily Returns Chart Title' =
+			
+			VAR IndexCount =
+			    COALESCE(
+			        COUNTROWS(VALUES('Dim_Index'[Index])),
+			        0
+			    )
+			
+			VAR SelectedIndex =
+			    SELECTEDVALUE('Dim_Index'[Index])
+			
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        IndexCount = 0,
+			            "DAILY RETURNS OVER TIME — NO MATCHING INDEX",
+			        IndexCount = 1,
+			            "DAILY RETURNS OVER TIME — " & UPPER(SelectedIndex),
+			        "DAILY RETURNS OVER TIME — SELECT ONE INDEX"
+			    )
+		displayFolder: Dynamic Titles\Volatility
+		lineageTag: f8558fff-8fee-4766-b71e-a5e007139dec
+
+	/// Dynamically updates the Risk-Adjusted Return chart title based on the metric selected through the Risk-Adjusted Metric field parameter. Returns a generic title when there is no unique metric selection.
+	measure 'Risk-Adjusted Return Chart Title' =
+			
+			VAR SelectedMetrics =
+			    SELECTCOLUMNS(
+			        SUMMARIZE(
+			            'Risk-Adjusted Metric',
+			            'Risk-Adjusted Metric'[Risk-Adjusted Metric],
+			            'Risk-Adjusted Metric'[Risk-Adjusted Metric Fields]
+			        ),
+			        "@Metric", 'Risk-Adjusted Metric'[Risk-Adjusted Metric]
+			    )
+			
+			VAR MetricCount =
+			    COUNTROWS(SelectedMetrics)
+			
+			VAR SelectedMetric =
+			    MAXX(SelectedMetrics, [@Metric])
+			
+			RETURN
+			    IF(
+			        MetricCount = 1,
+			        UPPER(SelectedMetric) & " BY INDEX",
+			        "RISK-ADJUSTED RETURN BY INDEX"
+			    )
+		displayFolder: Dynamic Titles\Risk
+		lineageTag: c462ca9d-49d3-460c-8b90-1c0ba80cc977
+
 	column Value
 		isHidden
 		formatString: 0

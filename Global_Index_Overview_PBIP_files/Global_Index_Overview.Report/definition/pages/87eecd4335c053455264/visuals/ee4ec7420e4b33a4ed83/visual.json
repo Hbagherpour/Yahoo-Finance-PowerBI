@@ -309,8 +309,13 @@
           "properties": {
             "text": {
               "expr": {
-                "Literal": {
-                  "Value": "'CUMULATIVE RETURN: TOP 5 PERFORMERS'"
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresTable"
+                    }
+                  },
+                  "Property": "Cumulative Return Chart Title"
                 }
               }
             },

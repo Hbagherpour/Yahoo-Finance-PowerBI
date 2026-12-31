@@ -251,8 +251,13 @@
           "properties": {
             "text": {
               "expr": {
-                "Literal": {
-                  "Value": "'DAILY RETURNS OVER TIME — SINGLE-INDEX VIEW'"
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MeasuresTable"
+                    }
+                  },
+                  "Property": "Daily Returns Chart Title"
                 }
               }
             },
